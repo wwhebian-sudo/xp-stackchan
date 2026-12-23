@@ -1,0 +1,20 @@
+# Build artifacts
+.pio/
+build/
+dist/
+*.bin
+*.elf
+*.pdb
+*.exe
+*.o
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
